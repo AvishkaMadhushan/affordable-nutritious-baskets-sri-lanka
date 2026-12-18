@@ -98,3 +98,20 @@ Sources: `outputs/h1_srilanka/summary.txt`, `cona_coca_monthly.csv`, `cona_coca_
 
 - **Laderman's 1947 calculation** cannot be repeated exactly. The 3-cent difference from $39.69 is attributed to hand rounding in the original, not tested.
 - **The Udari et al. comparison** uses only the two headline figures quoted in the report. Their district-level data is not available.
+
+## Local data and execution
+
+The required data/ and external/ files must be obtained
+from the approved coursework package and placed in their
+original folder structure.
+
+Third-party materials pending redistribution permission
+are not included in this GitHub snapshot.
+
+After setting up the environment and running the experiments,
+execute the verification script:
+
+    py -3.12 verify_results.py
+
+The verification script requires the generated outputs/
+directory.
