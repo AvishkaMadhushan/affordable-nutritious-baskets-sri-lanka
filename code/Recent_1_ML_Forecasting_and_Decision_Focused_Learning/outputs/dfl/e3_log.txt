@@ -1,0 +1,78 @@
+{'train': 95, 'val': 12, 'test': 33} features: ['mom1', 'mom3', 'mom6', 'mom12', 'seas', 'dev6', 'vol6', 'fx1', 'brent1', 'cpi1', 'msin', 'mcos']
+[Parallel(n_jobs=14)]: Using backend LokyBackend with 14 concurrent workers.
+[Parallel(n_jobs=14)]: Done   2 out of  20 | elapsed:  1.2min remaining: 11.1min
+[Parallel(n_jobs=14)]: Done   5 out of  20 | elapsed:  4.0min remaining: 11.9min
+[Parallel(n_jobs=14)]: Done   8 out of  20 | elapsed:  4.0min remaining:  6.0min
+[Parallel(n_jobs=14)]: Done  11 out of  20 | elapsed:  4.4min remaining:  3.6min
+[Parallel(n_jobs=14)]: Done  14 out of  20 | elapsed:  6.6min remaining:  2.8min
+[Parallel(n_jobs=14)]: Done  17 out of  20 | elapsed:  6.7min remaining:  1.2min
+[Parallel(n_jobs=14)]: Done  20 out of  20 | elapsed:  6.7min finished
+  tune MSE {'lr': 0.005} -> val rel regret 0.688% (ep 0)
+  tune MSE {'lr': 0.02} -> val rel regret 0.636% (ep 2)
+  tune SPO+ {'lr': 0.005} -> val rel regret 0.688% (ep 0)
+  tune SPO+ {'lr': 0.02} -> val rel regret 0.688% (ep 0)
+  tune DBB {'lr': 0.005, 'lambda_val': 0.1} -> val rel regret 0.688% (ep 0)
+  tune DBB {'lr': 0.005, 'lambda_val': 1.0} -> val rel regret 0.688% (ep 0)
+  tune DBB {'lr': 0.02, 'lambda_val': 0.1} -> val rel regret 0.688% (ep 0)
+  tune DBB {'lr': 0.02, 'lambda_val': 1.0} -> val rel regret 0.688% (ep 0)
+  tune FY {'lr': 0.005, 'sigma': 0.01, 'num_samples': 5} -> val rel regret 0.688% (ep 0)
+  tune FY {'lr': 0.005, 'sigma': 0.05, 'num_samples': 5} -> val rel regret 0.688% (ep 0)
+  tune FY {'lr': 0.02, 'sigma': 0.01, 'num_samples': 5} -> val rel regret 0.688% (ep 0)
+  tune FY {'lr': 0.02, 'sigma': 0.05, 'num_samples': 5} -> val rel regret 0.688% (ep 0)
+  tune DPO {'lr': 0.005, 'sigma': 0.01, 'num_samples': 5} -> val rel regret 0.688% (ep 0)
+  tune DPO {'lr': 0.005, 'sigma': 0.05, 'num_samples': 5} -> val rel regret 0.688% (ep 0)
+  tune DPO {'lr': 0.02, 'sigma': 0.01, 'num_samples': 5} -> val rel regret 0.688% (ep 0)
+  tune DPO {'lr': 0.02, 'sigma': 0.05, 'num_samples': 5} -> val rel regret 0.688% (ep 0)
+  tune NCE {'lr': 0.005, 'growth': 0.1} -> val rel regret 0.688% (ep 0)
+  tune NCE {'lr': 0.02, 'growth': 0.1} -> val rel regret 0.688% (ep 0)
+  tune MAP {'lr': 0.005, 'growth': 0.1} -> val rel regret 0.688% (ep 0)
+  tune MAP {'lr': 0.02, 'growth': 0.1} -> val rel regret 0.688% (ep 0)
+tuning done [409s]
+[Parallel(n_jobs=14)]: Using backend LokyBackend with 14 concurrent workers.
+[Parallel(n_jobs=14)]: Done   3 out of  21 | elapsed:   11.6s remaining:  1.2min
+[Parallel(n_jobs=14)]: Done   6 out of  21 | elapsed:  1.0min remaining:  2.6min
+[Parallel(n_jobs=14)]: Done   9 out of  21 | elapsed:  1.5min remaining:  2.0min
+[Parallel(n_jobs=14)]: Done  12 out of  21 | elapsed:  2.8min remaining:  2.1min
+[Parallel(n_jobs=14)]: Done  15 out of  21 | elapsed:  2.8min remaining:  1.1min
+[Parallel(n_jobs=14)]: Done  18 out of  21 | elapsed:  5.0min remaining:   49.9s
+[Parallel(n_jobs=14)]: Done  21 out of  21 | elapsed:  5.0min finished
+  final MSE seed 0: test rel regret 0.922%  MAPE 9.08%
+  final MSE seed 1: test rel regret 0.686%  MAPE 8.37%
+  final MSE seed 2: test rel regret 0.701%  MAPE 8.39%
+  final SPO+ seed 0: test rel regret 0.836%  MAPE 8.57%
+  final SPO+ seed 1: test rel regret 0.812%  MAPE 12.76%
+  final SPO+ seed 2: test rel regret 0.851%  MAPE 8.40%
+  final DBB seed 0: test rel regret 0.836%  MAPE 8.57%
+  final DBB seed 1: test rel regret 0.836%  MAPE 8.57%
+  final DBB seed 2: test rel regret 0.836%  MAPE 8.57%
+  final FY seed 0: test rel regret 0.836%  MAPE 8.57%
+  final FY seed 1: test rel regret 0.836%  MAPE 8.57%
+  final FY seed 2: test rel regret 0.836%  MAPE 8.57%
+  final DPO seed 0: test rel regret 0.836%  MAPE 8.57%
+  final DPO seed 1: test rel regret 0.836%  MAPE 8.57%
+  final DPO seed 2: test rel regret 1.012%  MAPE 12.62%
+  final NCE seed 0: test rel regret 0.836%  MAPE 8.57%
+  final NCE seed 1: test rel regret 0.836%  MAPE 8.57%
+  final NCE seed 2: test rel regret 0.836%  MAPE 8.57%
+  final MAP seed 0: test rel regret 0.836%  MAPE 8.57%
+  final MAP seed 1: test rel regret 0.836%  MAPE 8.57%
+  final MAP seed 2: test rel regret 0.836%  MAPE 8.57%
+                                   rel_regret_mean  rel_regret_sd  abs_regret_LKR_day  MAPE_mean
+split method                                                                                    
+test  DBB                                    0.836          0.000               3.878      8.572
+      DPO                                    0.895          0.101               4.158      9.921
+      FY                                     0.836          0.000               3.878      8.572
+      MAP                                    0.836          0.000               3.878      8.572
+      MSE                                    0.770          0.132               3.618      8.613
+      NCE                                    0.836          0.000               3.878      8.572
+      Naive (last month, theta=0)            0.836            NaN               3.878      8.572
+      SPO+                                   0.833          0.020               3.878      9.910
+val   DBB                                    0.688          0.000               2.904      9.675
+      DPO                                    0.657          0.053               2.727     11.395
+      FY                                     0.688          0.000               2.904      9.675
+      MAP                                    0.688          0.000               2.904      9.675
+      MSE                                    0.620          0.014               2.662     11.424
+      NCE                                    0.688          0.000               2.904      9.675
+      Naive (last month, theta=0)            0.688            NaN               2.904      9.675
+      SPO+                                   0.677          0.010               2.937     13.518
+done in 717s

@@ -1,0 +1,17 @@
+split,method,rel_regret_mean,rel_regret_sd,abs_regret_LKR_day,MAPE_mean
+test,DBB,0.836,0.0,3.878,8.572
+test,DPO,0.895,0.101,4.158,9.921
+test,FY,0.836,0.0,3.878,8.572
+test,MAP,0.836,0.0,3.878,8.572
+test,MSE,0.77,0.132,3.618,8.613
+test,NCE,0.836,0.0,3.878,8.572
+test,"Naive (last month, theta=0)",0.836,,3.878,8.572
+test,SPO+,0.833,0.02,3.878,9.91
+val,DBB,0.688,0.0,2.904,9.675
+val,DPO,0.657,0.053,2.727,11.395
+val,FY,0.688,0.0,2.904,9.675
+val,MAP,0.688,0.0,2.904,9.675
+val,MSE,0.62,0.014,2.662,11.424
+val,NCE,0.688,0.0,2.904,9.675
+val,"Naive (last month, theta=0)",0.688,,2.904,9.675
+val,SPO+,0.677,0.01,2.937,13.518
