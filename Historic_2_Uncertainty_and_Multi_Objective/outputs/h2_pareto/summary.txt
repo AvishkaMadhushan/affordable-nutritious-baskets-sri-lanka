@@ -1,0 +1,14 @@
+H2c  Cost vs mean nutrient shortfall (Pareto fronts)
+2022-09: CotD 488.97, shortfall of empty basket 100.0%, marginal gain first 10% of budget 0.528 pp/LKR, last 10% 0.010 pp/LKR
+2025-09: CotD 473.93, shortfall of empty basket 100.0%, marginal gain first 10% of budget 0.722 pp/LKR, last 10% 0.011 pp/LKR
+  month                        method seed  n_points  distinct_points  hypervolume  HV_ratio_to_exact    IGD  seconds
+2022-09 AUGMECON (exact, 101 budgets)    -       101              101       0.9396             1.0000 0.0000   0.9875
+2022-09    weighted sum (101 weights)    -       101               30       0.9112             0.9698 0.0270   0.8259
+2022-09    NSGA-II (pop 100, 400 gen)    1       100              100       0.9162             0.9751 0.0140   9.0628
+2022-09    NSGA-II (pop 100, 400 gen)    2       100              100       0.9212             0.9804 0.0121   7.8714
+2022-09    NSGA-II (pop 100, 400 gen)    3       100              100       0.9123             0.9710 0.0171  12.2998
+2025-09 AUGMECON (exact, 101 budgets)    -       101              101       0.9696             1.0000 0.0000   0.7297
+2025-09    weighted sum (101 weights)    -       101               31       0.9482             0.9779 0.0212   0.7268
+2025-09    NSGA-II (pop 100, 400 gen)    1       100              100       0.9475             0.9773 0.0135  10.4315
+2025-09    NSGA-II (pop 100, 400 gen)    2       100              100       0.9492             0.9790 0.0141   8.8931
+2025-09    NSGA-II (pop 100, 400 gen)    3       100              100       0.9459             0.9755 0.0138   8.5876

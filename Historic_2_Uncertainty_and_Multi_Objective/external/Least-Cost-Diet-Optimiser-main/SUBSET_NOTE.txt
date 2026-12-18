@@ -1,0 +1,3 @@
+food_nutrient.csv and food.csv here are the rows of the original USDA SR Legacy files in
+github.com Least-Cost-Diet-Optimiser (food_nutrient.csv 37 MB) for the 32 USDA foods (fdc_id) used by the Sri Lankan basket. All columns are kept unchanged.
+The scripts filter to these fdc_ids anyway, so results are identical to using the full files.

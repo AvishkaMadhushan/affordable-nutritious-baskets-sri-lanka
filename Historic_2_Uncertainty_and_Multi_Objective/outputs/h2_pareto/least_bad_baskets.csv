@@ -1,0 +1,9 @@
+month,budget_share_of_CotD,budget_LKR_day,mean_shortfall_%,nutrients_short_%,basket_g_day
+2022-09,0.25,122.244,43.981,Energy_kcal 61; Protein_g 19; Fat_g 89; Calcium_mg 87; Zinc_mg 44; Magnesium_mg 61; Potassium_mg 40; VitaminC_mg 71; Thiamin_mg 19; Riboflavin_mg 74; Niacin_mg 75; Folate_ugDFE 7; VitaminB12_ug 100,Dhal (red lentil) 150; Cowpea 4; Sweet potato 126; Breadfruit 39; Banana 103
+2022-09,0.5,244.487,13.99,Calcium_mg 78; Zinc_mg 2; Riboflavin_mg 58; VitaminB12_ug 100,Rice kekulu white 84; Kurakkan flour 150; Dhal (red lentil) 136; Coconut oil 23; Sweet potato 124; Breadfruit 228; Okra 37; Banana 116
+2022-09,0.75,366.731,3.817,Calcium_mg 28; Riboflavin_mg 8; VitaminB12_ug 28,Rice kekulu white 70; Kurakkan flour 150; Dhal (red lentil) 75; Milk powder 53; Coconut oil 10; Cassava 198; Sweet potato 101; Breadfruit 15; Okra 105; Banana 143
+2022-09,1.0,488.974,0.0,,Rice kekulu white 371; Kurakkan flour 20; Cowpea 58; Eggs 18; Tuna (kelavalla) 14; Milk powder 60; Coconut oil 12; Sweet potato 300; Breadfruit 106; Okra 200
+2025-09,0.25,118.483,37.342,Energy_kcal 52; Protein_g 7; Fat_g 79; Fibre_g 6; Calcium_mg 87; Zinc_mg 28; Magnesium_mg 44; Potassium_mg 51; VitaminA_ugRAE 42; Riboflavin_mg 77; Niacin_mg 48; VitaminB6_mg 15; VitaminB12_ug 100,Kurakkan flour 85; Dhal (red lentil) 150; Sweet potato 63; Papaya 141
+2025-09,0.5,236.965,12.491,Calcium_mg 80; Magnesium_mg 4; Riboflavin_mg 37; VitaminB12_ug 91,Wheat flour 99; Kurakkan flour 150; Dhal (red lentil) 150; Eggs 25; Coconut oil 20; Breadfruit 96; Pumpkin 195; Banana 200; Papaya 41
+2025-09,0.75,355.448,3.548,Calcium_mg 36; VitaminB12_ug 24,Rice kekulu white 115; Kurakkan flour 150; Dhal (red lentil) 136; Eggs 49; Milk powder 42; Coconut oil 7; Breadfruit 127; Pumpkin 158; Okra 58; Papaya 32
+2025-09,1.0,473.931,0.0,,Rice kekulu white 258; Kurakkan flour 85; Dhal (red lentil) 150; Green gram 52; Eggs 51; Milk powder 60; Coconut oil 3; Pumpkin 133; Okra 200; Papaya 36
