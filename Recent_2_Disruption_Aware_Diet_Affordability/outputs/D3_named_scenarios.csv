@@ -1,7 +1,0 @@
-scenario,cost_LKR,reoptimised_%,fixed_basket_%,foods_in_new_basket
-Import price shock (+50% imported foods),565.2352389468756,19.26541889088047,24.039828771411752,"Rice kekulu white, Kurakkan flour, Green gram, Eggs, Milk powder, Coconut oil, Pumpkin, Okra, Papaya"
-Vegetable supply shock (+100% vegetables),530.0711809566614,11.845753914011814,15.966555467048703,"Rice kekulu white, Kurakkan flour, Dhal (red lentil), Green gram, Eggs, Milk powder, Coconut oil, Sweet potato, Okra, Papaya"
-Fuel / transport shock (+15% all foods),545.0201163370166,14.999999999999991,14.999999999999991,"Rice kekulu white, Kurakkan flour, Dhal (red lentil), Green gram, Eggs, Milk powder, Coconut oil, Pumpkin, Okra, Papaya"
-Rice unavailable,480.8137482633385,1.4523673399474912,inf,"Wheat flour, Kurakkan flour, Dhal (red lentil), Green gram, Eggs, Milk powder, Coconut oil, Pumpkin, Okra, Papaya"
-Import ban: milk powder and dhal unavailable,1051.6594946852133,121.90161108478242,inf,"Green gram, Cowpea, Chickpea, Eggs, Tuna (kelavalla), Coconut oil, Sweet potato, Breadfruit, Jackfruit, Green beans, Cabbage, Pumpkin, Okra, Bitter gourd, Beetroot, Papaya, Red onion, Big onion"
-Combined: import + vegetable shock,621.3842832163673,31.11294505998563,40.006384238460434,"Rice kekulu white, Kurakkan flour, Green gram, Eggs, Milk powder, Coconut oil, Sweet potato, Okra, Papaya"
