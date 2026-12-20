@@ -1,0 +1,30 @@
+       cost_LKR_day  cost_USD_day    CCPI  cost_change_%  CCPI_change_%
+month                                                                  
+2013         146.22          1.13   60.98            NaN            NaN
+2014         156.05          1.20   65.40           6.72           7.26
+2015         159.49          1.18   68.83           2.21           5.25
+2016         151.58          1.04   70.94          -4.96           3.06
+2017         163.63          1.07   79.21           7.95          11.65
+2018         167.26          1.03   78.91           2.22          -0.38
+2019         190.19          1.06   79.60          13.71           0.88
+2020         196.67          1.06   88.78           3.41          11.54
+2021         242.38          1.22   98.70          23.24          11.17
+2022         428.05          1.33  205.66          76.60         108.37
+2023         476.82          1.46  227.47          11.39          10.60
+2024         477.00          1.58  232.34           0.04           2.14
+2025         475.75          1.59  238.03          -0.26           2.45
+
+limiting nutrients (% of months binding):
+ Fat_g             100.0
+Calcium_mg        100.0
+Niacin_mg         100.0
+VitaminB12_ug     100.0
+VitaminC_mg        81.7
+VitaminA_ugRAE     73.2
+Zinc_mg            20.3
+Potassium_mg       11.1
+Energy_kcal         7.2
+Magnesium_mg        5.9
+Folate_ugDFE        4.6
+
+peak CotD 521.0 LKR/day in 2024-01; latest 473.9 LKR/day (1.57 USD at market rate)

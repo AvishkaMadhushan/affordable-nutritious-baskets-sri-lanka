@@ -1,0 +1,82 @@
+S1 top foods, +50 % price:
+   month              food  in_basket  shock_%  cost_change_%
+2022-09       Milk powder       True     50.0          17.39
+2022-09              Okra       True     50.0           4.84
+2022-09      Sweet potato       True     50.0           2.18
+2022-09 Rice kekulu white       True     50.0           1.66
+2022-09       Coconut oil       True     50.0           0.44
+2022-09            Cowpea       True     50.0           0.27
+2022-09              Eggs       True     50.0           0.23
+2022-09  Tuna (kelavalla)       True     50.0           0.06
+2025-09       Milk powder       True     50.0          18.89
+2025-09              Okra       True     50.0           5.66
+2025-09              Eggs       True     50.0           3.46
+2025-09    Kurakkan flour       True     50.0           3.11
+2025-09        Green gram       True     50.0           2.05
+2025-09 Rice kekulu white       True     50.0           1.38
+2025-09           Pumpkin       True     50.0           0.53
+2025-09            Papaya       True     50.0           0.52
+
+S2:
+ month   2022-09        2025-09       
+shock_%    25.0   50.0    25.0   50.0
+group                                
+animal    11.29  22.57   11.18  22.35
+cereal     4.19   7.06    3.78   6.67
+fat        0.25   0.44    0.14   0.27
+fruit      0.00   0.00    0.32   0.52
+pulse      1.57   2.20    3.67   4.26
+starchy    1.35   2.21    0.00   0.00
+sugar      0.00   0.00    0.00   0.00
+veg        2.42   4.84    3.36   6.19
+
+S3:
+   month  base_LKR_day  after_10%_LKR_day  cost_change_%  basket_changed
+2022-09        488.97             537.87           10.0           False
+2025-09        473.93             521.32           10.0           False
+
+S4:
+   month              food  grams_day  share_of_cost_%  exit_price_multiplier
+2022-09 Rice kekulu white     370.80            15.88                   1.12
+2022-09    Kurakkan flour      20.49             1.64                   1.04
+2022-09            Cowpea      57.77             9.50                   1.03
+2022-09              Eggs      17.57             3.56                   1.46
+2022-09  Tuna (kelavalla)      14.12             6.81                   1.01
+2022-09       Milk powder      60.00            34.77                    inf
+2022-09       Coconut oil      11.52             1.38                   9.97
+2022-09      Sweet potato     300.00            13.07                   1.52
+2022-09        Breadfruit     106.12             3.71                   1.03
+2022-09              Okra     200.00             9.67                   2.75
+2025-09 Rice kekulu white     257.74            11.38                   1.21
+2025-09    Kurakkan flour      84.71             6.30                   1.62
+2025-09 Dhal (red lentil)     150.00            10.29                   1.04
+2025-09        Green gram      52.49             9.53                   1.27
+2025-09              Eggs      50.56             6.91                   1.92
+2025-09       Milk powder      60.00            37.79                    inf
+2025-09       Coconut oil       3.43             0.54                   2.98
+2025-09           Pumpkin     133.30             4.66                   1.11
+2025-09              Okra     200.00            11.31                   2.63
+2025-09            Papaya      35.75             1.28                   1.41
+
+S5:
+   month  food_unavailable  delta_k_%  with_others_+25%_%
+2022-09 Rice kekulu white       1.66               27.08
+2022-09    Kurakkan flour       0.06               25.07
+2022-09            Cowpea       0.27               25.33
+2022-09              Eggs       0.23               25.29
+2022-09  Tuna (kelavalla)       0.06               25.08
+2022-09       Milk powder        inf                 inf
+2022-09       Coconut oil       6.14               32.68
+2022-09      Sweet potato       2.22               27.77
+2022-09        Breadfruit       0.06               25.08
+2022-09              Okra      16.55               45.69
+2025-09 Rice kekulu white       1.38               26.72
+2025-09    Kurakkan flour       3.85               29.81
+2025-09 Dhal (red lentil)       0.37               25.46
+2025-09        Green gram       2.05               27.57
+2025-09              Eggs       4.45               30.56
+2025-09       Milk powder        inf                 inf
+2025-09       Coconut oil       1.08               26.34
+2025-09           Pumpkin       0.53               25.67
+2025-09              Okra      15.62               44.53
+2025-09            Papaya       0.52               25.65

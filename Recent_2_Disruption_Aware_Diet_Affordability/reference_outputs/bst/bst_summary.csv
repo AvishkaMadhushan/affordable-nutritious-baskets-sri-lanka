@@ -1,0 +1,4 @@
+month,root_cost_LKR_day,root_basket_g_day,tree_nodes,infeasible_nodes,sets_SCI_ge_5%,single_foods_ge_5%,seconds
+2019-09,181.63,Rice kekulu white 285 g; Kurakkan flour 102 g; Green gram 100 g; Eggs 51 g; Milk powder 60 g; Coconut oil 5 g; Sweet potato 79 g; Okra 200 g; Papaya 53 g,3971,1036,33,"Milk powder, Okra",19.3
+2022-09,488.97,Rice kekulu white 371 g; Kurakkan flour 20 g; Cowpea 58 g; Eggs 18 g; Tuna (kelavalla) 14 g; Milk powder 60 g; Coconut oil 12 g; Sweet potato 300 g; Breadfruit 106 g; Okra 200 g,4051,1022,32,"Milk powder, Okra, Coconut oil",31.1
+2025-09,473.93,Rice kekulu white 258 g; Kurakkan flour 85 g; Dhal (red lentil) 150 g; Green gram 52 g; Eggs 51 g; Milk powder 60 g; Coconut oil 3 g; Pumpkin 133 g; Okra 200 g; Papaya 36 g,3998,1024,24,"Milk powder, Okra",43.7
