@@ -1,0 +1,265 @@
+month,food,in_basket,shock_%,cost_change_%
+2022-09,Rice kekulu white,True,10.0,1.448
+2022-09,Rice kekulu white,True,25.0,1.663
+2022-09,Rice kekulu white,True,50.0,1.663
+2022-09,Rice kekulu white,True,100.0,1.663
+2022-09,Rice nadu white,False,10.0,0.0
+2022-09,Rice nadu white,False,25.0,0.0
+2022-09,Rice nadu white,False,50.0,0.0
+2022-09,Rice nadu white,False,100.0,0.0
+2022-09,Rice samba,False,10.0,0.0
+2022-09,Rice samba,False,25.0,0.0
+2022-09,Rice samba,False,50.0,0.0
+2022-09,Rice samba,False,100.0,0.0
+2022-09,Wheat flour,False,10.0,0.0
+2022-09,Wheat flour,False,25.0,0.0
+2022-09,Wheat flour,False,50.0,0.0
+2022-09,Wheat flour,False,100.0,0.0
+2022-09,Kurakkan flour,True,10.0,0.058
+2022-09,Kurakkan flour,True,25.0,0.058
+2022-09,Kurakkan flour,True,50.0,0.058
+2022-09,Kurakkan flour,True,100.0,0.058
+2022-09,Dhal (red lentil),False,10.0,0.0
+2022-09,Dhal (red lentil),False,25.0,0.0
+2022-09,Dhal (red lentil),False,50.0,0.0
+2022-09,Dhal (red lentil),False,100.0,0.0
+2022-09,Green gram,False,10.0,0.0
+2022-09,Green gram,False,25.0,0.0
+2022-09,Green gram,False,50.0,0.0
+2022-09,Green gram,False,100.0,0.0
+2022-09,Cowpea,True,10.0,0.267
+2022-09,Cowpea,True,25.0,0.267
+2022-09,Cowpea,True,50.0,0.267
+2022-09,Cowpea,True,100.0,0.267
+2022-09,Chickpea,False,10.0,0.0
+2022-09,Chickpea,False,25.0,0.0
+2022-09,Chickpea,False,50.0,0.0
+2022-09,Chickpea,False,100.0,0.0
+2022-09,Chicken,False,10.0,0.0
+2022-09,Chicken,False,25.0,0.0
+2022-09,Chicken,False,50.0,0.0
+2022-09,Chicken,False,100.0,0.0
+2022-09,Eggs,True,10.0,0.139
+2022-09,Eggs,True,25.0,0.201
+2022-09,Eggs,True,50.0,0.233
+2022-09,Eggs,True,100.0,0.233
+2022-09,Tuna (kelavalla),True,10.0,0.064
+2022-09,Tuna (kelavalla),True,25.0,0.064
+2022-09,Tuna (kelavalla),True,50.0,0.064
+2022-09,Tuna (kelavalla),True,100.0,0.064
+2022-09,Milk powder,True,10.0,3.477
+2022-09,Milk powder,True,25.0,8.693
+2022-09,Milk powder,True,50.0,17.387
+2022-09,Milk powder,True,100.0,34.773
+2022-09,Coconut oil,True,10.0,0.138
+2022-09,Coconut oil,True,25.0,0.253
+2022-09,Coconut oil,True,50.0,0.442
+2022-09,Coconut oil,True,100.0,0.82
+2022-09,Potatoes,False,10.0,0.0
+2022-09,Potatoes,False,25.0,0.0
+2022-09,Potatoes,False,50.0,0.0
+2022-09,Potatoes,False,100.0,0.0
+2022-09,Cassava,False,10.0,0.0
+2022-09,Cassava,False,25.0,0.0
+2022-09,Cassava,False,50.0,0.0
+2022-09,Cassava,False,100.0,0.0
+2022-09,Sweet potato,True,10.0,0.73
+2022-09,Sweet potato,True,25.0,1.273
+2022-09,Sweet potato,True,50.0,2.178
+2022-09,Sweet potato,True,100.0,2.217
+2022-09,Breadfruit,True,10.0,0.063
+2022-09,Breadfruit,True,25.0,0.063
+2022-09,Breadfruit,True,50.0,0.063
+2022-09,Breadfruit,True,100.0,0.063
+2022-09,Jackfruit,False,10.0,0.0
+2022-09,Jackfruit,False,25.0,0.0
+2022-09,Jackfruit,False,50.0,0.0
+2022-09,Jackfruit,False,100.0,0.0
+2022-09,Carrot,False,10.0,0.0
+2022-09,Carrot,False,25.0,0.0
+2022-09,Carrot,False,50.0,0.0
+2022-09,Carrot,False,100.0,0.0
+2022-09,Green beans,False,10.0,0.0
+2022-09,Green beans,False,25.0,0.0
+2022-09,Green beans,False,50.0,0.0
+2022-09,Green beans,False,100.0,0.0
+2022-09,Cabbage,False,10.0,0.0
+2022-09,Cabbage,False,25.0,0.0
+2022-09,Cabbage,False,50.0,0.0
+2022-09,Cabbage,False,100.0,0.0
+2022-09,Pumpkin,False,10.0,0.0
+2022-09,Pumpkin,False,25.0,0.0
+2022-09,Pumpkin,False,50.0,0.0
+2022-09,Pumpkin,False,100.0,0.0
+2022-09,Tomato,False,10.0,0.0
+2022-09,Tomato,False,25.0,0.0
+2022-09,Tomato,False,50.0,0.0
+2022-09,Tomato,False,100.0,0.0
+2022-09,Brinjal,False,10.0,0.0
+2022-09,Brinjal,False,25.0,0.0
+2022-09,Brinjal,False,50.0,0.0
+2022-09,Brinjal,False,100.0,0.0
+2022-09,Okra,True,10.0,0.967
+2022-09,Okra,True,25.0,2.418
+2022-09,Okra,True,50.0,4.836
+2022-09,Okra,True,100.0,9.672
+2022-09,Bitter gourd,False,10.0,0.0
+2022-09,Bitter gourd,False,25.0,0.0
+2022-09,Bitter gourd,False,50.0,0.0
+2022-09,Bitter gourd,False,100.0,0.0
+2022-09,Beetroot,False,10.0,0.0
+2022-09,Beetroot,False,25.0,0.0
+2022-09,Beetroot,False,50.0,0.0
+2022-09,Beetroot,False,100.0,0.0
+2022-09,Banana,False,10.0,0.0
+2022-09,Banana,False,25.0,0.0
+2022-09,Banana,False,50.0,0.0
+2022-09,Banana,False,100.0,0.0
+2022-09,Papaya,False,10.0,0.0
+2022-09,Papaya,False,25.0,0.0
+2022-09,Papaya,False,50.0,0.0
+2022-09,Papaya,False,100.0,0.0
+2022-09,Red onion,False,10.0,0.0
+2022-09,Red onion,False,25.0,0.0
+2022-09,Red onion,False,50.0,0.0
+2022-09,Red onion,False,100.0,0.0
+2022-09,Big onion,False,10.0,0.0
+2022-09,Big onion,False,25.0,0.0
+2022-09,Big onion,False,50.0,0.0
+2022-09,Big onion,False,100.0,0.0
+2022-09,Sugar,False,10.0,0.0
+2022-09,Sugar,False,25.0,0.0
+2022-09,Sugar,False,50.0,0.0
+2022-09,Sugar,False,100.0,0.0
+2025-09,Rice kekulu white,True,10.0,1.118
+2025-09,Rice kekulu white,True,25.0,1.377
+2025-09,Rice kekulu white,True,50.0,1.377
+2025-09,Rice kekulu white,True,100.0,1.377
+2025-09,Rice nadu white,False,10.0,0.0
+2025-09,Rice nadu white,False,25.0,0.0
+2025-09,Rice nadu white,False,50.0,0.0
+2025-09,Rice nadu white,False,100.0,0.0
+2025-09,Rice samba,False,10.0,0.0
+2025-09,Rice samba,False,25.0,0.0
+2025-09,Rice samba,False,50.0,0.0
+2025-09,Rice samba,False,100.0,0.0
+2025-09,Wheat flour,False,10.0,0.0
+2025-09,Wheat flour,False,25.0,0.0
+2025-09,Wheat flour,False,50.0,0.0
+2025-09,Wheat flour,False,100.0,0.0
+2025-09,Kurakkan flour,True,10.0,0.63
+2025-09,Kurakkan flour,True,25.0,1.575
+2025-09,Kurakkan flour,True,50.0,3.115
+2025-09,Kurakkan flour,True,100.0,3.848
+2025-09,Dhal (red lentil),True,10.0,0.372
+2025-09,Dhal (red lentil),True,25.0,0.372
+2025-09,Dhal (red lentil),True,50.0,0.372
+2025-09,Dhal (red lentil),True,100.0,0.372
+2025-09,Green gram,True,10.0,0.901
+2025-09,Green gram,True,25.0,1.957
+2025-09,Green gram,True,50.0,2.054
+2025-09,Green gram,True,100.0,2.054
+2025-09,Cowpea,False,10.0,0.0
+2025-09,Cowpea,False,25.0,0.0
+2025-09,Cowpea,False,50.0,0.0
+2025-09,Cowpea,False,100.0,0.0
+2025-09,Chickpea,False,10.0,0.0
+2025-09,Chickpea,False,25.0,0.0
+2025-09,Chickpea,False,50.0,0.0
+2025-09,Chickpea,False,100.0,0.0
+2025-09,Chicken,False,10.0,0.0
+2025-09,Chicken,False,25.0,0.0
+2025-09,Chicken,False,50.0,0.0
+2025-09,Chicken,False,100.0,0.0
+2025-09,Eggs,True,10.0,0.691
+2025-09,Eggs,True,25.0,1.729
+2025-09,Eggs,True,50.0,3.457
+2025-09,Eggs,True,100.0,4.45
+2025-09,Tuna (kelavalla),False,10.0,0.0
+2025-09,Tuna (kelavalla),False,25.0,0.0
+2025-09,Tuna (kelavalla),False,50.0,0.0
+2025-09,Tuna (kelavalla),False,100.0,0.0
+2025-09,Milk powder,True,10.0,3.779
+2025-09,Milk powder,True,25.0,9.447
+2025-09,Milk powder,True,50.0,18.894
+2025-09,Milk powder,True,100.0,37.788
+2025-09,Coconut oil,True,10.0,0.054
+2025-09,Coconut oil,True,25.0,0.135
+2025-09,Coconut oil,True,50.0,0.271
+2025-09,Coconut oil,True,100.0,0.542
+2025-09,Potatoes,False,10.0,0.0
+2025-09,Potatoes,False,25.0,0.0
+2025-09,Potatoes,False,50.0,0.0
+2025-09,Potatoes,False,100.0,0.0
+2025-09,Cassava,False,10.0,0.0
+2025-09,Cassava,False,25.0,0.0
+2025-09,Cassava,False,50.0,0.0
+2025-09,Cassava,False,100.0,0.0
+2025-09,Sweet potato,False,10.0,0.0
+2025-09,Sweet potato,False,25.0,0.0
+2025-09,Sweet potato,False,50.0,0.0
+2025-09,Sweet potato,False,100.0,0.0
+2025-09,Breadfruit,False,10.0,0.0
+2025-09,Breadfruit,False,25.0,0.0
+2025-09,Breadfruit,False,50.0,0.0
+2025-09,Breadfruit,False,100.0,0.0
+2025-09,Jackfruit,False,10.0,0.0
+2025-09,Jackfruit,False,25.0,0.0
+2025-09,Jackfruit,False,50.0,0.0
+2025-09,Jackfruit,False,100.0,0.0
+2025-09,Carrot,False,10.0,0.0
+2025-09,Carrot,False,25.0,0.0
+2025-09,Carrot,False,50.0,0.0
+2025-09,Carrot,False,100.0,0.0
+2025-09,Green beans,False,10.0,0.0
+2025-09,Green beans,False,25.0,0.0
+2025-09,Green beans,False,50.0,0.0
+2025-09,Green beans,False,100.0,0.0
+2025-09,Cabbage,False,10.0,0.0
+2025-09,Cabbage,False,25.0,0.0
+2025-09,Cabbage,False,50.0,0.0
+2025-09,Cabbage,False,100.0,0.0
+2025-09,Pumpkin,True,10.0,0.466
+2025-09,Pumpkin,True,25.0,0.534
+2025-09,Pumpkin,True,50.0,0.534
+2025-09,Pumpkin,True,100.0,0.534
+2025-09,Tomato,False,10.0,0.0
+2025-09,Tomato,False,25.0,0.0
+2025-09,Tomato,False,50.0,0.0
+2025-09,Tomato,False,100.0,0.0
+2025-09,Brinjal,False,10.0,0.0
+2025-09,Brinjal,False,25.0,0.0
+2025-09,Brinjal,False,50.0,0.0
+2025-09,Brinjal,False,100.0,0.0
+2025-09,Okra,True,10.0,1.131
+2025-09,Okra,True,25.0,2.828
+2025-09,Okra,True,50.0,5.656
+2025-09,Okra,True,100.0,11.311
+2025-09,Bitter gourd,False,10.0,0.0
+2025-09,Bitter gourd,False,25.0,0.0
+2025-09,Bitter gourd,False,50.0,0.0
+2025-09,Bitter gourd,False,100.0,0.0
+2025-09,Beetroot,False,10.0,0.0
+2025-09,Beetroot,False,25.0,0.0
+2025-09,Beetroot,False,50.0,0.0
+2025-09,Beetroot,False,100.0,0.0
+2025-09,Banana,False,10.0,0.0
+2025-09,Banana,False,25.0,0.0
+2025-09,Banana,False,50.0,0.0
+2025-09,Banana,False,100.0,0.0
+2025-09,Papaya,True,10.0,0.128
+2025-09,Papaya,True,25.0,0.32
+2025-09,Papaya,True,50.0,0.524
+2025-09,Papaya,True,100.0,0.524
+2025-09,Red onion,False,10.0,0.0
+2025-09,Red onion,False,25.0,0.0
+2025-09,Red onion,False,50.0,0.0
+2025-09,Red onion,False,100.0,0.0
+2025-09,Big onion,False,10.0,0.0
+2025-09,Big onion,False,25.0,0.0
+2025-09,Big onion,False,50.0,0.0
+2025-09,Big onion,False,100.0,0.0
+2025-09,Sugar,False,10.0,0.0
+2025-09,Sugar,False,25.0,0.0
+2025-09,Sugar,False,50.0,0.0
+2025-09,Sugar,False,100.0,0.0

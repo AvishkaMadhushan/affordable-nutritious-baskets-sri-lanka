@@ -1,0 +1,208 @@
+Colab: False | CPU cores: 4 | cvxpy 1.10.0
+food_prices.xlsx                           checksum OK
+macroeconomic_and_energy_indicators.csv    checksum OK
+food.csv                                   checksum OK
+food_nutrient.csv                          checksum OK
+basket_nutrients_per_kg.csv                checksum OK
+nutrient matrix equals the cached copy: True
+153 months x 33 foods, 2013-01 .. 2025-09
+CotD 2025-09: 473.93 LKR per adult per day
+Rice kekulu white    258.0
+Kurakkan flour        85.0
+Dhal (red lentil)    150.0
+Green gram            52.0
+Eggs                  51.0
+Milk powder           60.0
+Coconut oil            3.0
+Pumpkin              133.0
+Okra                 200.0
+Papaya                36.0
+feasible months: 153 / 153
+peak CotD 521.0 LKR/day in 2024-01; latest 473.9 LKR/day (1.57 USD at market rate), 2.5x the 2019 level
+
+limiting nutrients (% of months binding):
+ Fat_g             100.0
+Calcium_mg        100.0
+Niacin_mg         100.0
+VitaminB12_ug     100.0
+VitaminC_mg        81.7
+VitaminA_ugRAE     73.2
+Zinc_mg            20.3
+Potassium_mg       11.1
+Energy_kcal         7.2
+Magnesium_mg        5.9
+Folate_ugDFE        4.6
+       cost_LKR_day  cost_USD_day    CCPI  cost_change_%  CCPI_change_%
+month                                                                  
+2013         146.22          1.13   60.97            NaN            NaN
+2014         156.05          1.20   65.40           6.72           7.26
+2015         159.49          1.18   68.83           2.21           5.25
+2016         151.58          1.04   70.94          -4.96           3.06
+2017         163.63          1.07   79.21           7.95          11.65
+2018         167.26          1.03   78.91           2.22          -0.38
+2019         190.19          1.06   79.60          13.71           0.88
+2020         196.67          1.06   88.78           3.41          11.54
+2021         242.38          1.22   98.70          23.24          11.17
+2022         428.05          1.33  205.66          76.60         108.37
+2023         476.82          1.46  227.47          11.39          10.60
+2024         477.00          1.58  232.34           0.04           2.14
+2025         475.75          1.59  238.03          -0.26           2.45
+Spending shares 2025-09 (% of basket cost):
+animal    44.70
+pulse     19.82
+cereal    17.69
+veg       15.97
+fruit      1.28
+fat        0.54
+BST 2019-09
+    depth 1: 9 nodes (1 infeasible, 0 duplicates pruned)
+    depth 2: 51 nodes (8 infeasible, 27 duplicates pruned)
+    depth 3: 233 nodes (45 infeasible, 196 duplicates pruned)
+    depth 4: 872 nodes (206 infeasible, 989 duplicates pruned)
+    depth 5: 2805 nodes (776 infeasible, 3745 duplicates pruned)
+  root 181.63 LKR/day; 33 sets with SCI >= 5% or infeasible  [48s]
+BST 2022-09
+    depth 1: 10 nodes (1 infeasible, 0 duplicates pruned)
+    depth 2: 53 nodes (9 infeasible, 30 duplicates pruned)
+    depth 3: 225 nodes (46 infeasible, 189 duplicates pruned)
+    depth 4: 853 nodes (199 infeasible, 900 duplicates pruned)
+    depth 5: 2909 nodes (767 infeasible, 3715 duplicates pruned)
+  root 488.97 LKR/day; 32 sets with SCI >= 5% or infeasible  [97s]
+BST 2025-09
+    depth 1: 10 nodes (1 infeasible, 0 duplicates pruned)
+    depth 2: 55 nodes (9 infeasible, 35 duplicates pruned)
+    depth 3: 235 nodes (48 infeasible, 234 duplicates pruned)
+    depth 4: 863 nodes (206 infeasible, 1058 duplicates pruned)
+    depth 5: 2834 nodes (760 infeasible, 3961 duplicates pruned)
+  root 473.93 LKR/day; 24 sets with SCI >= 5% or infeasible  [141s]
+     month  root_cost_LKR_day  tree_nodes  infeasible_nodes  sets_SCI_ge_5%              single_foods_ge_5%  seconds
+0  2019-09             181.63        3971              1036              33               Milk powder, Okra     48.1
+1  2022-09             488.97        4051              1022              32  Milk powder, Okra, Coconut oil     96.6
+2  2025-09             473.93        3998              1024              24               Milk powder, Okra    140.5
+    depth                                                          exclusion_set  increase_vs_root_%  subset_cost_increase_%  infeasible
+0       1                                                            Milk powder                 inf                     inf        True
+1       1                                                                   Okra               15.62                   15.62       False
+2       2                                                Eggs + Tuna (kelavalla)               27.21                   21.79       False
+3       2                                                     Eggs + Coconut oil               11.99                    7.21       False
+4       3                                      Chicken + Eggs + Tuna (kelavalla)                 inf                     inf        True
+5       3                                        Sweet potato + Carrot + Pumpkin                 inf                     inf        True
+6       3                                         Eggs + Tuna (kelavalla) + Okra               43.95                   13.16       False
+7       3                            Kurakkan flour + Chicken + Tuna (kelavalla)               16.76                    8.06       False
+8       4                          Kurakkan flour + Chicken + Eggs + Coconut oil                 inf                     inf        True
+9       4                                Chickpea + Chicken + Eggs + Coconut oil                 inf                     inf        True
+10      4                       Dhal (red lentil) + Chicken + Eggs + Coconut oil               45.67                   26.89       False
+11      4                      Kurakkan flour + Chickpea + Chicken + Coconut oil               19.21                    8.97       False
+12      4                     Kurakkan flour + Chicken + Tuna (kelavalla) + Okra               32.55                    6.91       False
+13      4              Kurakkan flour + Chicken + Tuna (kelavalla) + Coconut oil               23.29                    5.59       False
+14      5  Kurakkan flour + Dhal (red lentil) + Chickpea + Chicken + Coconut oil               91.48                   60.62       False
+15      5           Dhal (red lentil) + Chicken + Eggs + Coconut oil + Jackfruit               87.66                   28.83       False
+16      5        Wheat flour + Kurakkan flour + Chickpea + Chicken + Coconut oil               31.04                    9.93       False
+17      5              Dhal (red lentil) + Chicken + Eggs + Coconut oil + Papaya               58.36                    8.71       False
+18      5   Kurakkan flour + Chickpea + Chicken + Tuna (kelavalla) + Coconut oil               32.24                    7.26       False
+19      5    Kurakkan flour + Dhal (red lentil) + Green gram + Cowpea + Chickpea               15.97                    6.84       False
+20      5              Dhal (red lentil) + Chicken + Eggs + Coconut oil + Tomato               55.14                    6.50       False
+21      5          Kurakkan flour + Chickpea + Chicken + Coconut oil + Jackfruit               26.79                    6.36       False
+22      5                            Green gram + Cowpea + Eggs + Cabbage + Okra               34.31                    6.11       False
+23      5              Dhal (red lentil) + Chicken + Eggs + Coconut oil + Banana               52.96                    5.01       False
+S1 top foods, +50 % price:
+  month              food  in_basket  shock_%  cost_change_%
+2022-09       Milk powder       True     50.0          17.39
+2022-09              Okra       True     50.0           4.84
+2022-09      Sweet potato       True     50.0           2.18
+2022-09 Rice kekulu white       True     50.0           1.66
+2022-09       Coconut oil       True     50.0           0.44
+2025-09       Milk powder       True     50.0          18.89
+2025-09              Okra       True     50.0           5.66
+2025-09              Eggs       True     50.0           3.46
+2025-09    Kurakkan flour       True     50.0           3.12
+2025-09        Green gram       True     50.0           2.05[Parallel(n_jobs=4)]: Using backend LokyBackend with 4 concurrent workers.
+[Parallel(n_jobs=4)]: Done  10 tasks      | elapsed: 14.1min
+[Parallel(n_jobs=4)]: Done  39 out of  39 | elapsed: 45.0min finished
+
+
+S2 group shocks (% change in CotD):
+month   2022-09        2025-09       
+shock_%    25.0   50.0    25.0   50.0
+group                                
+animal    11.29  22.57   11.18  22.35
+cereal     4.19   7.06    3.78   6.67
+fat        0.25   0.44    0.14   0.27
+fruit      0.00   0.00    0.32   0.52
+pulse      1.58   2.20    3.67   4.26
+starchy    1.35   2.21    0.00   0.00
+sugar      0.00   0.00    0.00   0.00
+veg        2.42   4.84    3.36   6.19
+
+S3 uniform +10 %:
+  month  base_LKR_day  after_10%_LKR_day  cost_change_%  basket_changed
+2022-09        488.97             537.87           10.0           False
+2025-09        473.93             521.32           10.0           False
+S4 exit price multipliers (inf = never leaves the basket):
+  month              food  grams_day  share_of_cost_%  exit_price_multiplier
+2022-09 Rice kekulu white     370.80            15.88                   1.12
+2022-09    Kurakkan flour      20.49             1.64                   1.03
+2022-09            Cowpea      57.77             9.51                   1.03
+2022-09              Eggs      17.57             3.56                   1.46
+2022-09  Tuna (kelavalla)      14.12             6.81                   1.01
+2022-09       Milk powder      60.00            34.77                    inf
+2022-09       Coconut oil      11.52             1.38                   9.96
+2022-09      Sweet potato     300.00            13.07                   1.52
+2022-09        Breadfruit     106.12             3.71                   1.03
+2022-09              Okra     200.00             9.67                   2.75
+2025-09 Rice kekulu white     257.74            11.38                   1.21
+2025-09    Kurakkan flour      84.70             6.30                   1.62
+2025-09 Dhal (red lentil)     150.00            10.29                   1.04
+2025-09        Green gram      52.49             9.53                   1.27
+2025-09              Eggs      50.56             6.91                   1.92
+2025-09       Milk powder      60.00            37.79                    inf
+2025-09       Coconut oil       3.43             0.54                   2.98
+2025-09           Pumpkin     133.30             4.66                   1.12
+2025-09              Okra     200.00            11.31                   2.63
+2025-09            Papaya      35.75             1.28                   1.41
+
+S5 unavailability + 25 % inflation of all other foods:
+  month  food_unavailable  delta_k_%  with_others_+25%_%
+2022-09 Rice kekulu white       1.66               27.08
+2022-09    Kurakkan flour       0.06               25.07
+2022-09            Cowpea       0.27               25.33
+2022-09              Eggs       0.23               25.29
+2022-09  Tuna (kelavalla)       0.06               25.08
+2022-09       Milk powder        inf                 inf
+2022-09       Coconut oil       6.14               32.68
+2022-09      Sweet potato       2.22               27.77
+2022-09        Breadfruit       0.06               25.08
+2022-09              Okra      16.55               45.69
+2025-09 Rice kekulu white       1.38               26.72
+2025-09    Kurakkan flour       3.85               29.81
+2025-09 Dhal (red lentil)       0.37               25.46
+2025-09        Green gram       2.05               27.57
+2025-09              Eggs       4.45               30.56
+2025-09       Milk powder        inf                 inf
+2025-09       Coconut oil       1.08               26.34
+2025-09           Pumpkin       0.53               25.67
+2025-09              Okra      15.62               44.53
+2025-09            Papaya       0.52               25.66
+39 quarterly plans, Omega [0.5, 1.0, 1.5, 2.0, 3.0], 500 scenarios each, 4 parallel jobs
+done in 2700s
+                          NO  RO Ω=0.5  RO Ω=1.0  RO Ω=2.0  RO Ω=3.0
+per                                                                 
+none (per = 0)          1.08      0.98      1.12      1.69      2.40
+limited (per = 0.1)     1.04      0.93      1.05      1.57      2.24
+free (monthly re-plan)  0.00     -0.00     -0.00     -0.00     -0.00
+14 of 14 key results match the submitted run
+                                             result  submitted run  this run  match
+0                        D1 CotD Sep 2025 (LKR/day)        473.931   473.931   True
+1                           D1 CotD change 2022 (%)         76.600    76.604   True
+2                            D1 peak CotD (LKR/day)        521.011   521.011   True
+3                             D2 risky sets 2019-09         33.000    33.000   True
+4                             D2 risky sets 2022-09         32.000    32.000   True
+5                             D2 risky sets 2025-09         24.000    24.000   True
+6                             D2 tree nodes 2025-09       3998.000  3998.000   True
+7               D3 milk powder +50% price, 2025 (%)         18.894    18.894   True
+8        D3 okra unavailable + 25% others, 2025 (%)         44.527    44.527   True
+9                           D4 regret NO, fixed (%)          1.080     1.080   True
+10                    D4 regret RO Ω=0.5, fixed (%)          0.978     0.978   True
+11                      D4 regret RO Ω=3, fixed (%)          2.401     2.401   True
+12               D4 regret NO, free re-planning (%)          0.000     0.000   True
+13  D4 500-scenario worst case, RO Ω=1, fixed (LKR)        877.993   877.993   True
+outputs written to C:\Users\94766\AppData\Local\Temp\claude\s\452821874783\scratchpad\proj2\outputs

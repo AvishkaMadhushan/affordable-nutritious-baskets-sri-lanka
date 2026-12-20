@@ -1,0 +1,73 @@
+BST 2019-09
+    depth 1: 9 nodes (1 infeasible, 0 duplicates pruned)
+    depth 2: 51 nodes (8 infeasible, 27 duplicates pruned)
+    depth 3: 233 nodes (45 infeasible, 196 duplicates pruned)
+    depth 4: 872 nodes (206 infeasible, 989 duplicates pruned)
+    depth 5: 2805 nodes (776 infeasible, 3745 duplicates pruned)
+    solving 2869 subsets not in the tree
+  root 181.63 LKR/day; 33 sets with SCI >= 5% or infeasible  [26s]
+                                exclusion_set  increase_vs_root_%  subset_cost_increase_%
+                                  Milk powder                 inf                     inf
+                                         Okra               10.20                   10.20
+                      Eggs + Tuna (kelavalla)               23.39                   20.83
+                            Green gram + Okra               19.95                    8.85
+                           Eggs + Coconut oil               11.57                    8.61
+                 Kurakkan flour + Coconut oil                8.99                    6.10
+            Kurakkan flour + Tuna (kelavalla)                7.88                    5.58
+            Chicken + Eggs + Tuna (kelavalla)                 inf                     inf
+              Sweet potato + Carrot + Pumpkin                 inf                     inf
+  Kurakkan flour + Chicken + Tuna (kelavalla)               30.96                   21.40
+                   Green gram + Cowpea + Okra               30.92                    9.15
+               Eggs + Tuna (kelavalla) + Okra               34.38                    8.90
+       Kurakkan flour + Chicken + Coconut oil               18.49                    8.71
+                    Eggs + Coconut oil + Okra               18.52                    5.03
+Kurakkan flour + Chicken + Eggs + Coconut oil                 inf                     inf
+BST 2022-09
+    depth 1: 10 nodes (1 infeasible, 0 duplicates pruned)
+    depth 2: 53 nodes (9 infeasible, 30 duplicates pruned)
+    depth 3: 225 nodes (46 infeasible, 189 duplicates pruned)
+    depth 4: 853 nodes (199 infeasible, 900 duplicates pruned)
+    depth 5: 2909 nodes (767 infeasible, 3715 duplicates pruned)
+    solving 3249 subsets not in the tree
+  root 488.97 LKR/day; 32 sets with SCI >= 5% or infeasible  [38s]
+                                exclusion_set  increase_vs_root_%  subset_cost_increase_%
+                                  Milk powder                 inf                     inf
+                                         Okra               16.55                   16.55
+                                  Coconut oil                6.14                    6.14
+                      Eggs + Tuna (kelavalla)               27.25                   26.95
+                           Eggs + Coconut oil               15.67                    8.98
+            Kurakkan flour + Tuna (kelavalla)                7.24                    7.18
+            Chicken + Eggs + Tuna (kelavalla)                 inf                     inf
+              Sweet potato + Carrot + Pumpkin                 inf                     inf
+               Eggs + Tuna (kelavalla) + Okra               43.80                   13.01
+  Kurakkan flour + Chicken + Tuna (kelavalla)               18.35                   10.35
+                    Eggs + Coconut oil + Okra               31.08                    7.70
+                   Green gram + Cowpea + Okra               28.99                    6.27
+     Kurakkan flour + Tuna (kelavalla) + Okra               23.56                    5.80
+Kurakkan flour + Chicken + Eggs + Coconut oil                 inf                     inf
+      Chickpea + Chicken + Eggs + Coconut oil                 inf                     inf
+BST 2025-09
+    depth 1: 10 nodes (1 infeasible, 0 duplicates pruned)
+    depth 2: 55 nodes (9 infeasible, 35 duplicates pruned)
+    depth 3: 235 nodes (48 infeasible, 234 duplicates pruned)
+    depth 4: 863 nodes (206 infeasible, 1058 duplicates pruned)
+    depth 5: 2834 nodes (760 infeasible, 3961 duplicates pruned)
+    solving 2876 subsets not in the tree
+  root 473.93 LKR/day; 24 sets with SCI >= 5% or infeasible  [49s]
+                                                        exclusion_set  increase_vs_root_%  subset_cost_increase_%
+                                                          Milk powder                 inf                     inf
+                                                                 Okra               15.62                   15.62
+                                              Eggs + Tuna (kelavalla)               27.21                   21.79
+                                                   Eggs + Coconut oil               11.99                    7.21
+                                    Chicken + Eggs + Tuna (kelavalla)                 inf                     inf
+                                      Sweet potato + Carrot + Pumpkin                 inf                     inf
+                                       Eggs + Tuna (kelavalla) + Okra               43.95                   13.16
+                          Kurakkan flour + Chicken + Tuna (kelavalla)               16.76                    8.06
+                        Kurakkan flour + Chicken + Eggs + Coconut oil                 inf                     inf
+                              Chickpea + Chicken + Eggs + Coconut oil                 inf                     inf
+                     Dhal (red lentil) + Chicken + Eggs + Coconut oil               45.67                   26.89
+                    Kurakkan flour + Chickpea + Chicken + Coconut oil               19.21                    8.97
+                   Kurakkan flour + Chicken + Tuna (kelavalla) + Okra               32.55                    6.91
+            Kurakkan flour + Chicken + Tuna (kelavalla) + Coconut oil               23.29                    5.59
+Kurakkan flour + Dhal (red lentil) + Chickpea + Chicken + Coconut oil               91.48                   60.62
+done in 49s

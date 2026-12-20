@@ -1,2 +1,5 @@
 data/*.xlsx binary
 data/*.csv -text
+reference_outputs/** -text
+outputs/** -text
+*.png binary
