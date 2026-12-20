@@ -10,7 +10,9 @@ Implementation of **Recent Development 2** for the CM4604 group project *Afforda
 
 **Colab (no Google Drive, no uploads).** Click the badge, then *Runtime → Run all*. The notebook downloads the two data files from
 [`data/`](data/) in this repository, checks their SHA-256 checksums and writes all tables and figures to `outputs/`
-(zipped as `recent2_outputs.zip` at the end). Run time in Colab: about 10–15 minutes (D2 depth-5 tree and D4 SOCPs are the longest parts).
+(zipped as `recent2_outputs.zip` at the end). While the repository is private, GitHub refuses anonymous downloads:
+the notebook then shows an upload dialog — select `food_prices.xlsx` and then `basket_nutrients_per_kg.csv` from this `data/` folder
+(download them from GitHub first). Opening a private repository in Colab also needs *File → Open notebook → GitHub → Include private repos*. Run time in Colab: about 10–15 minutes (D2 depth-5 tree and D4 SOCPs are the longest parts).
 
 **Locally.** Python 3.10+ with `numpy pandas scipy matplotlib openpyxl cvxpy`, then run the notebook from inside this folder;
 the files in `data/` are used directly.
