@@ -1,0 +1,33 @@
+fdc_id,data_type,description,food_category_id,publication_date
+168393,sr_legacy_food,"Balsam-pear (bitter gourd), pods, raw",11,2019-04-01
+168448,sr_legacy_food,"Pumpkin, raw",11,2019-04-01
+168482,sr_legacy_food,"Sweet potato, raw, unprepared (Includes foods for USDA's Food Distribution Program)",11,2019-04-01
+169145,sr_legacy_food,"Beets, raw",11,2019-04-01
+169228,sr_legacy_food,"Eggplant, raw",11,2019-04-01
+169260,sr_legacy_food,"Okra, raw",11,2019-04-01
+169655,sr_legacy_food,"Sugars, granulated",19,2019-04-01
+169756,sr_legacy_food,"Rice, white, long-grain, regular, raw, unenriched",20,2019-04-01
+169760,sr_legacy_food,"Rice, white, medium-grain, raw, unenriched",20,2019-04-01
+169761,sr_legacy_food,"Wheat flour, white, all-purpose, unenriched",20,2019-04-01
+169926,sr_legacy_food,"Papayas, raw",9,2019-04-01
+169961,sr_legacy_food,"Beans, snap, green, raw",11,2019-04-01
+169975,sr_legacy_food,"Cabbage, raw",11,2019-04-01
+169985,sr_legacy_food,"Cassava, raw",11,2019-04-01
+170000,sr_legacy_food,"Onions, raw",11,2019-04-01
+170026,sr_legacy_food,"Potatoes, flesh and skin, raw",11,2019-04-01
+170393,sr_legacy_food,"Carrots, raw",11,2019-04-01
+170457,sr_legacy_food,"Tomatoes, red, ripe, raw, year round average",11,2019-04-01
+170499,sr_legacy_food,"Shallots, raw",11,2019-04-01
+171287,sr_legacy_food,"Egg, whole, raw, fresh",1,2019-04-01
+171412,sr_legacy_food,"Oil, coconut",4,2019-04-01
+171447,sr_legacy_food,"Chicken, broilers or fryers, meat and skin, raw",5,2019-04-01
+171714,sr_legacy_food,"Breadfruit, raw",9,2019-04-01
+172023,sr_legacy_food,Millet flour,20,2019-04-01
+173454,sr_legacy_food,"Milk, dry, whole, without added vitamin D",1,2019-04-01
+173756,sr_legacy_food,"Chickpeas (garbanzo beans, bengal gram), mature seeds, raw",16,2019-04-01
+173758,sr_legacy_food,"Cowpeas, common (blackeyes, crowder, southern), mature seeds, raw",16,2019-04-01
+173944,sr_legacy_food,"Bananas, raw",9,2019-04-01
+174256,sr_legacy_food,"Mung beans, mature seeds, raw",16,2019-04-01
+174284,sr_legacy_food,"Lentils, pink or red, raw",16,2019-04-01
+174687,sr_legacy_food,"Jackfruit, raw",9,2019-04-01
+175159,sr_legacy_food,"Fish, tuna, fresh, yellowfin, raw",15,2019-04-01
