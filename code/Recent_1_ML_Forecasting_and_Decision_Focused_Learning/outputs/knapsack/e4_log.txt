@@ -1,0 +1,282 @@
+cvxpylayers/diffcp not installed -> DCOL skipped
+100 runs (10 configs x 10 seeds), 14 parallel, max_epochs=35
+[Parallel(n_jobs=14)]: Using backend LokyBackend with 14 concurrent workers.
+Seed set to 0
+GPU available: False, used: False
+TPU available: False, using: 0 TPU cores
+💡 Tip: For seamless cloud logging and experiment tracking, try installing [litlogger](https://pypi.org/project/litlogger/) to enable LitLogger, which logs metrics and artifacts automatically to the Lightning Experiments platform.
+Seed set to 1
+GPU available: False, used: False
+TPU available: False, using: 0 TPU cores
+💡 Tip: For seamless cloud logging and experiment tracking, try installing [litlogger](https://pypi.org/project/litlogger/) to enable LitLogger, which logs metrics and artifacts automatically to the Lightning Experiments platform.
+Seed set to 6
+GPU available: False, used: False
+TPU available: False, using: 0 TPU cores
+💡 Tip: For seamless cloud logging and experiment tracking, try installing [litlogger](https://pypi.org/project/litlogger/) to enable LitLogger, which logs metrics and artifacts automatically to the Lightning Experiments platform.
+Seed set to 3
+GPU available: False, used: False
+TPU available: False, using: 0 TPU cores
+💡 Tip: For seamless cloud logging and experiment tracking, try installing [litlogger](https://pypi.org/project/litlogger/) to enable LitLogger, which logs metrics and artifacts automatically to the Lightning Experiments platform.
+Seed set to 5
+GPU available: False, used: False
+TPU available: False, using: 0 TPU cores
+💡 Tip: For seamless cloud logging and experiment tracking, try installing [litlogger](https://pypi.org/project/litlogger/) to enable LitLogger, which logs metrics and artifacts automatically to the Lightning Experiments platform.
+Seed set to 2
+GPU available: False, used: False
+TPU available: False, using: 0 TPU cores
+💡 Tip: For seamless cloud logging and experiment tracking, try installing [litlogger](https://pypi.org/project/litlogger/) to enable LitLogger, which logs metrics and artifacts automatically to the Lightning Experiments platform.
+Seed set to 4
+GPU available: False, used: False
+TPU available: False, using: 0 TPU cores
+💡 Tip: For seamless cloud logging and experiment tracking, try installing [litlogger](https://pypi.org/project/litlogger/) to enable LitLogger, which logs metrics and artifacts automatically to the Lightning Experiments platform.
+Seed set to 7
+GPU available: False, used: False
+TPU available: False, using: 0 TPU cores
+💡 Tip: For seamless cloud logging and experiment tracking, try installing [litlogger](https://pypi.org/project/litlogger/) to enable LitLogger, which logs metrics and artifacts automatically to the Lightning Experiments platform.
+Seed set to 0
+GPU available: False, used: False
+TPU available: False, using: 0 TPU cores
+💡 Tip: For seamless cloud logging and experiment tracking, try installing [litlogger](https://pypi.org/project/litlogger/) to enable LitLogger, which logs metrics and artifacts automatically to the Lightning Experiments platform.
+Seed set to 8
+Seed set to 3
+GPU available: False, used: False
+TPU available: False, using: 0 TPU cores
+💡 Tip: For seamless cloud logging and experiment tracking, try installing [litlogger](https://pypi.org/project/litlogger/) to enable LitLogger, which logs metrics and artifacts automatically to the Lightning Experiments platform.
+GPU available: False, used: False
+TPU available: False, using: 0 TPU cores
+💡 Tip: For seamless cloud logging and experiment tracking, try installing [litlogger](https://pypi.org/project/litlogger/) to enable LitLogger, which logs metrics and artifacts automatically to the Lightning Experiments platform.
+Seed set to 9
+GPU available: False, used: False
+TPU available: False, using: 0 TPU cores
+💡 Tip: For seamless cloud logging and experiment tracking, try installing [litlogger](https://pypi.org/project/litlogger/) to enable LitLogger, which logs metrics and artifacts automatically to the Lightning Experiments platform.
+Seed set to 2
+GPU available: False, used: False
+TPU available: False, using: 0 TPU cores
+💡 Tip: For seamless cloud logging and experiment tracking, try installing [litlogger](https://pypi.org/project/litlogger/) to enable LitLogger, which logs metrics and artifacts automatically to the Lightning Experiments platform.
+Seed set to 1
+GPU available: False, used: False
+TPU available: False, using: 0 TPU cores
+💡 Tip: For seamless cloud logging and experiment tracking, try installing [litlogger](https://pypi.org/project/litlogger/) to enable LitLogger, which logs metrics and artifacts automatically to the Lightning Experiments platform.
+`Trainer.fit` stopped: `max_epochs=35` reached.
+Seed set to 0
+`Trainer.fit` stopped: `max_epochs=35` reached.
+`Trainer.fit` stopped: `max_epochs=35` reached.
+Seed set to 2
+Seed set to 1
+`Trainer.fit` stopped: `max_epochs=35` reached.
+Seed set to 3
+[Parallel(n_jobs=14)]: Done   4 tasks      | elapsed:  3.6min
+Seed set to 4
+Seed set to 5
+Seed set to 6
+Seed set to 7
+Seed set to 4
+Seed set to 5
+Seed set to 6
+Seed set to 7
+Seed set to 8
+Seed set to 9
+Seed set to 0
+Seed set to 1
+Seed set to 8
+Seed set to 9
+Seed set to 2
+Seed set to 3
+`Trainer.fit` stopped: `max_epochs=35` reached.
+`Trainer.fit` stopped: `max_epochs=35` reached.
+Seed set to 6
+Seed set to 5
+`Trainer.fit` stopped: `max_epochs=35` reached.
+`Trainer.fit` stopped: `max_epochs=35` reached.
+Seed set to 0
+`Trainer.fit` stopped: `max_epochs=35` reached.
+`Trainer.fit` stopped: `max_epochs=35` reached.
+Seed set to 9
+`Trainer.fit` stopped: `max_epochs=35` reached.
+`Trainer.fit` stopped: `max_epochs=35` reached.
+Seed set to 7
+Seed set to 8
+Seed set to 1
+Seed set to 4
+`Trainer.fit` stopped: `max_epochs=35` reached.
+Seed set to 3
+`Trainer.fit` stopped: `max_epochs=35` reached.
+Seed set to 2
+[Parallel(n_jobs=14)]: Done  13 tasks      | elapsed: 13.9min
+Seed set to 4
+Seed set to 5
+Seed set to 6
+Seed set to 7
+Seed set to 8
+Seed set to 9
+Seed set to 0
+Seed set to 1
+Seed set to 2
+Seed set to 3
+Seed set to 0
+Seed set to 4
+Seed set to 1
+[Parallel(n_jobs=14)]: Done  22 tasks      | elapsed: 19.3min
+Seed set to 5
+Seed set to 2
+Seed set to 3
+Seed set to 6
+Seed set to 7
+Seed set to 6
+Seed set to 4
+Seed set to 9
+Seed set to 8
+Seed set to 5
+Seed set to 7
+Seed set to 8
+Seed set to 9
+Seed set to 0
+Seed set to 1
+Seed set to 2
+Seed set to 3
+Seed set to 2
+Seed set to 0
+Seed set to 3
+Seed set to 4
+[Parallel(n_jobs=14)]: Done  33 tasks      | elapsed: 28.8min
+Seed set to 1
+Seed set to 5
+Seed set to 6
+Seed set to 7
+Seed set to 4
+Seed set to 8
+Seed set to 5
+Seed set to 9
+Seed set to 6
+Seed set to 0
+Seed set to 2
+Seed set to 1
+Seed set to 3
+Seed set to 0
+Seed set to 7
+Seed set to 1
+Seed set to 2
+Seed set to 3
+Seed set to 4
+Seed set to 5
+Seed set to 4
+Seed set to 6
+Seed set to 6
+Seed set to 5
+[Parallel(n_jobs=14)]: Done  44 tasks      | elapsed: 37.2min
+Seed set to 7
+Seed set to 8
+Seed set to 7
+Seed set to 9
+Seed set to 8
+Seed set to 0
+Seed set to 9
+Seed set to 8
+Seed set to 9
+Seed set to 1
+Seed set to 2
+Seed set to 3
+Seed set to 0
+Seed set to 4
+Seed set to 3
+Seed set to 1
+Seed set to 2
+Seed set to 5
+Seed set to 6
+Seed set to 7
+Seed set to 4
+Seed set to 8
+Seed set to 5
+Seed set to 6
+[Parallel(n_jobs=14)]: Done  57 tasks      | elapsed: 50.3min
+Seed set to 9
+Seed set to 0
+Seed set to 7
+Seed set to 2
+Seed set to 3
+Seed set to 0
+Seed set to 1
+Seed set to 4
+Seed set to 2
+Seed set to 1
+Seed set to 3
+Seed set to 4
+Seed set to 5
+Seed set to 5
+Seed set to 6
+Seed set to 7
+Seed set to 6
+Seed set to 8
+Seed set to 7
+Seed set to 8
+Seed set to 8
+Seed set to 9
+Seed set to 0
+Seed set to 1
+Seed set to 9
+Seed set to 9
+Seed set to 2
+[Parallel(n_jobs=14)]: Done  70 tasks      | elapsed: 53.7min
+Seed set to 3
+Seed set to 0
+Seed set to 0
+Seed set to 3
+Seed set to 4
+Seed set to 5
+Seed set to 6
+Seed set to 3
+Seed set to 2
+Seed set to 6
+Seed set to 7
+Seed set to 7
+Seed set to 1
+Seed set to 5
+Seed set to 2
+Seed set to 8
+Seed set to 9
+Seed set to 0
+Seed set to 1
+Seed set to 4
+Seed set to 2
+Seed set to 3
+Seed set to 4
+Seed set to 1
+Seed set to 8
+Seed set to 5
+Seed set to 9
+Seed set to 6
+[Parallel(n_jobs=14)]: Done  84 out of 100 | elapsed: 62.0min remaining: 11.8min
+Seed set to 7
+Seed set to 0
+Seed set to 3
+Seed set to 8
+Seed set to 9
+Seed set to 1
+Seed set to 4
+Seed set to 2
+Seed set to 6
+Seed set to 5
+Seed set to 7
+Seed set to 6
+Seed set to 5
+Seed set to 4
+[Parallel(n_jobs=14)]: Done  95 out of 100 | elapsed: 66.3min remaining:  3.5min
+Seed set to 7
+Seed set to 9
+Seed set to 8
+Seed set to 9
+Seed set to 8
+[Parallel(n_jobs=14)]: Done 100 out of 100 | elapsed: 67.0min finished
+                         test_rel_regret_mean  test_rel_regret_sd  test_mse_mean  n_seeds  train_seconds_mean
+config                                                                                                       
+IMLE                                   0.1082              0.0049    143852.3594       10            899.7859
+DBB                                    0.1098              0.0060    143662.6562       10            876.8532
+IntOpt                                 0.1145              0.0079    142591.5406       10            760.3882
+SPO                                    0.1425              0.0314    109642.8344       10            789.8269
+baseline_mse                           0.1490              0.0246     95566.8664       10            133.8586
+CachingPO_MAP_c                        0.1639              0.0140    117649.3750       10            214.1244
+CachingPO_pairwise_diff                0.1670              0.0295    107601.7719       10            552.9001
+CachingPO_listwise                     0.2779              0.0632    147055.9047       10            214.7191
+FenchelYoung                           0.2884              0.0351    147060.4516       10            491.9465
+CachingPO_pairwise                     0.3022              0.0699    146726.2156       10            391.5104
+done in 4022s

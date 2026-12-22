@@ -1,0 +1,18 @@
+method,family,rel_regret_mean,rel_regret_sd,abs_regret_LKR_day,MAPE_mean
+"PtO: ARIMA(1,1,1)",Predict-then-optimise (E1 forecaster),0.5693295081783406,0.0,2.7191398268973983,8.502714961426424
+PtO: Linear (MSE),"Predict-then-optimise (linear, MSE)",0.77,0.132,3.618,8.613
+SPO+,Decision-focused learning (linear),0.833,0.02,3.878,9.91
+DBB,Decision-focused learning (linear),0.836,0.0,3.878,8.572
+NCE,Decision-focused learning (linear),0.836,0.0,3.878,8.572
+MAP,Decision-focused learning (linear),0.836,0.0,3.878,8.572
+"Naive (last month, theta=0)",Naive,0.836,,3.878,8.572
+FY,Decision-focused learning (linear),0.836,0.0,3.878,8.572
+PtO: Naive (last value),Predict-then-optimise (E1 forecaster),0.8364739854177713,0.0,3.877587891559134,8.724190301530417
+DPO,Decision-focused learning (linear),0.895,0.101,4.158,9.921
+PtO: XGBoost,Predict-then-optimise (E1 forecaster),2.1001016413807747,0.0,9.932480037894296,13.48805685271149
+PtO: RandomForest,Predict-then-optimise (E1 forecaster),3.0733489702936403,0.0,14.494749165339588,15.559776741918824
+"PtO: LSTM (univariate, Zhang-style)",Predict-then-optimise (E1 forecaster),3.8898694368055224,0.0,18.37984134605546,21.656048669185004
+PtO: CatBoost,Predict-then-optimise (E1 forecaster),4.194564579428329,0.0,19.75840539215179,17.78528663606577
+PtO: LightGBM,Predict-then-optimise (E1 forecaster),5.353757726051239,0.0,25.312016799607342,21.053244157016234
+"PtO: LSTM (repo, multivariate)",Predict-then-optimise (E1 forecaster),6.824736843377267,0.0,32.58388559431554,18.370065641789843
+PtO: LinearRegression,Predict-then-optimise (E1 forecaster),21.08875149509641,0.0,100.61480880270133,25.018503546111
